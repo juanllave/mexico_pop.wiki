@@ -19,10 +19,6 @@ library(tidyverse)
 library(scales)
 library(readxl)
 library(patchwork)
-
-# Set working directory
-setwd('~/Documents/repos/R/mexico_pop')
-dir  <- getwd()
 ```
 
 Afterwards, we retrieve the data. Upon loading, we remove unnecessary columns from the original dataset using select. The columns we are removing present the data by age groups, if we wished to create more complex plots that show the population changing by this measure, we could leave them, but for now, these will not be necessary.
